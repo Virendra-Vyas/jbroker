@@ -1,0 +1,7 @@
+target/
+data/
+tests/node/node_modules/
+__pycache__/
+*.class
+.idea/
+.vscode/

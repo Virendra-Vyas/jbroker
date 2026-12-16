@@ -1,0 +1,8 @@
+{
+  "name": "jbroker-node-tests",
+  "private": true,
+  "description": "kafkajs client used by tests/test_clients.py",
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}
